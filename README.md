@@ -1,4 +1,4 @@
-**Ciência da Computação**
+**Análise e Desenvolvimento de Sistemas**
 <br>
 
 ### Tecnologias & Ferramentas
